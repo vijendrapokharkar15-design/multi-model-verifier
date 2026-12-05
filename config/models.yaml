@@ -14,6 +14,11 @@ roles:
     # Groq free tier allows 1,000 output tokens per minute for this model.
     # An audit report needs a few hundred, so cap requests below the limit.
     max_tokens: 900
+  judge:
+    # Grades eval answers against references. Not OpenAI by default, so the
+    # chief's provider is not marking its own answers.
+    primary: gemini/gemini-3.5-flash-lite
+    fallback: openai/gpt-4.1-mini
 
 settings:
   temperature: 0.2

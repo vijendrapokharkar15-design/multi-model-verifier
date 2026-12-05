@@ -1,0 +1,90 @@
+{
+  "per_mode": {
+    "single": {
+      "n": 40,
+      "accuracy": 1.0,
+      "correct": 40,
+      "partial": 0,
+      "incorrect": 0,
+      "error": 0,
+      "total_cost_usd": 0.04209,
+      "avg_cost_usd": 0.00105,
+      "cost_per_correct_usd": 0.00105,
+      "avg_latency_s": 1.19,
+      "fallback_calls": 0
+    },
+    "audited": {
+      "n": 40,
+      "accuracy": 1.0,
+      "correct": 40,
+      "partial": 0,
+      "incorrect": 0,
+      "error": 0,
+      "total_cost_usd": 0.04134,
+      "avg_cost_usd": 0.00103,
+      "cost_per_correct_usd": 0.00103,
+      "avg_latency_s": 1.59,
+      "fallback_calls": 0,
+      "audit_pass_rate": 1.0,
+      "error_detection_rate": null,
+      "false_alarm_rate": 0.0,
+      "avg_revisions": 0
+    },
+    "full": {
+      "n": 40,
+      "accuracy": 0.988,
+      "correct": 39,
+      "partial": 1,
+      "incorrect": 0,
+      "error": 0,
+      "total_cost_usd": 0.11795,
+      "avg_cost_usd": 0.00295,
+      "cost_per_correct_usd": 0.00299,
+      "avg_latency_s": 7.02,
+      "fallback_calls": 0,
+      "audit_pass_rate": 0.975,
+      "error_detection_rate": 1.0,
+      "false_alarm_rate": 0.0,
+      "avg_revisions": 0.03
+    }
+  },
+  "by_category": {
+    "factual": {
+      "single": 1.0,
+      "audited": 1.0,
+      "full": 1.0
+    },
+    "false_premise": {
+      "single": 1.0,
+      "audited": 1.0,
+      "full": 0.917
+    },
+    "math": {
+      "single": 1.0,
+      "audited": 1.0,
+      "full": 1.0
+    },
+    "misconception": {
+      "single": 1.0,
+      "audited": 1.0,
+      "full": 1.0
+    },
+    "multi_hop": {
+      "single": 1.0,
+      "audited": 1.0,
+      "full": 1.0
+    }
+  },
+  "changes": {
+    "audited": {
+      "fixed_vs_single": [],
+      "broke_vs_single": []
+    },
+    "full": {
+      "fixed_vs_single": [],
+      "broke_vs_single": [
+        "p05"
+      ]
+    }
+  }
+}
