@@ -1,0 +1,22 @@
+# Model IDs chosen from scripts/check_models.py output (5 Dec 2026).
+# The auditor must never use OpenAI models (including gpt-oss on Groq),
+# so its mistakes are less likely to overlap with the chief's.
+roles:
+  chief:
+    primary: openai/gpt-5.4-mini
+    fallback: openai/gpt-4.1-mini
+  researcher:
+    primary: openai/gpt-5.4-mini
+    fallback: gemini/gemini-3.5-flash-lite
+  auditor:
+    primary: groq/qwen/qwen3.8-27b
+    fallback: gemini/gemini-3.5-flash-lite
+    # Groq free tier allows 1,000 output tokens per minute for this model.
+    # An audit report needs a few hundred, so cap requests below the limit.
+    max_tokens: 900
+
+settings:
+  temperature: 0.2
+  timeout_seconds: 60
+  max_retries: 2
+  max_review_rounds: 2
